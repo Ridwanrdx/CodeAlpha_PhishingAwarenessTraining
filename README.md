@@ -39,3 +39,10 @@ Developed a better understanding of phishing techniques, social engineering, onl
 **Domain:** Cyber Security  
 **Project:** Phishing Awareness Training
 
+## Project Demonstration
+
+A recorded video presentation explaining the project, phishing attacks, common warning signs, prevention techniques and key lessons.
+
+**Watch the Project Presentation:**
+
+[Click here to watch the video](https://drive.google.com/file/d/1wvG2VuL9njhbBVdMp9VukiJ-hNdKFNrQ/view?usp=sharing)
